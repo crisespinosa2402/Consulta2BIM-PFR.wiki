@@ -37,6 +37,52 @@ _A continuación se muestra un ejemplo escrito en [Java](https://en.wikipedia.or
 ![image](https://github.com/crisespinosa2402/Consulta2BIM-PFR/assets/115649783/c5d8e1f3-aaed-4a2d-a038-980baeccd420)
 ![image](https://github.com/crisespinosa2402/Consulta2BIM-PFR/assets/115649783/bb697f21-95e6-49d6-8128-fbc2a551a0ab)
 
+**Ventajas y desventajas**
+
+_**Ventajas:**_
+
+* **Mejora la escalabilidad:** _La programación reactiva aprovecha los recursos de forma eficiente y puede escalar fácilmente para manejar un gran número de solicitudes._
+* **Alta disponibilidad:** _La programación reactiva se diseña para asegurar que los sistemas estén disponibles durante los períodos de alta demanda._
+* **Mejora la eficiencia:** _La programación reactiva se diseña de tal manera que no se desperdicien recursos. Esto mejora la eficiencia y reduce los costos de computación._
+* **Simplifica la programación de aplicaciones concurrentes:** _La programación reactiva simplifica la creación de aplicaciones concurrentes, lo que permite a los desarrolladores centrarse en la lógica de negocios en lugar de administrar los hilos._
+* **Mejora el rendimiento:** _La programación reactiva se diseña para minimizar el tiempo de respuesta y mejorar el rendimiento de la aplicación. Esto permite que la aplicación responda rápidamente a las solicitudes del usuario._
+
+_**Desventajas**_
+* **Mayor complejidad:** _La programación reactiva puede ser más complicada que otras formas de programación. Esto significa que los desarrolladores deben tener una comprensión más profunda de la programación para poder utilizarla de forma eficaz. Esto también significa que los errores pueden ser más difíciles de diagnosticar y corregir._
+* **Mayor curva de aprendizaje:** _Debido a la mayor complejidad de la programación reactiva, también hay una mayor curva de aprendizaje para los desarrolladores. Esto significa que los desarrolladores pueden necesitar pasar más tiempo aprendiendo y practicando los conceptos básicos antes de poder comenzar a escribir código._
+* **Falta de soporte:** _Debido a que la programación reactiva es relativamente nueva, todavía hay una falta de soporte en comparación con otras formas de programación más establecidas. Esto significa que los desarrolladores pueden tener dificultades para encontrar una amplia gama de documentación y recursos útiles si necesitan ayuda para construir aplicaciones con programación reactiva._
+
+**Frameworks:**
+
+_**Bibliotecas de Programación Reactiva:**_
+
+**_RxJava:_** _Diseñado para Java._
+
+_**RxJS:** Desarrollado para JavaScript._
+
+_**Rx.NET**_: Orientado a .NET._
+
+_Estas implementaciones se fundamentan en la biblioteca ReactiveX, ofreciendo una interfaz coherente para la programación reactiva en diversos lenguajes de programación._
+
+**_Reactor (Project Reactor):_**
+
+_Reactor, un marco de programación reactiva diseñado para Java, proporciona abstracciones que facilitan el trabajo con flujos de datos de manera reactiva. Es comúnmente empleado en el desarrollo de aplicaciones basadas en el framework Spring._
+
+**_Akka:_**
+
+_Akka se presenta como un conjunto de herramientas y un entorno de ejecución para la construcción de sistemas distribuidos y concurrentes basados en el modelo de actores. Este toolkit es idóneo para la implementación de sistemas reactivos capaces de gestionar eficientemente la concurrencia y la escalabilidad._
+
+**_Vert.x:_**
+
+_Vert.x, un toolkit destinado a la creación de aplicaciones reactivas en la Máquina Virtual de Java (JVM), destaca por su adecuación al desarrollo de aplicaciones que requieren escalabilidad y alto rendimiento._
+
+**_Angular:_**
+
+_Angular, un framework de desarrollo para la construcción de aplicaciones web de página única (SPA), incorpora un enfoque reactivo para gestionar eventos y actualizaciones en la interfaz de usuario._
+
+**_Vue.js:_**
+
+_Vue.js, un framework progresivo para la construcción de interfaces de usuario, aunque no exclusivamente reactivo, exhibe características reactivas en su sistema de componentes y en la manipulación del Document Object Model (DOM)._
 
 
 
