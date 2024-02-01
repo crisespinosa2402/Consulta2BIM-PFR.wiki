@@ -56,33 +56,154 @@ _**Desventajas**_
 
 _**Bibliotecas de Programación Reactiva:**_
 
-**_RxJava:_** _Diseñado para Java._
+**_`RxJava:`_** _Diseñado para Java._
 
-_**RxJS:** Desarrollado para JavaScript._
+_**`RxJS:`** Desarrollado para JavaScript._
 
-_**Rx.NET**_: Orientado a .NET._
+_**`Rx.NET`**_: Orientado a .NET._
 
 _Estas implementaciones se fundamentan en la biblioteca ReactiveX, ofreciendo una interfaz coherente para la programación reactiva en diversos lenguajes de programación._
 
-**_Reactor (Project Reactor):_**
+**_`Reactor (Project Reactor):`_**
 
 _Reactor, un marco de programación reactiva diseñado para Java, proporciona abstracciones que facilitan el trabajo con flujos de datos de manera reactiva. Es comúnmente empleado en el desarrollo de aplicaciones basadas en el framework Spring._
 
-**_Akka:_**
+**_`Akka:`_**
 
 _Akka se presenta como un conjunto de herramientas y un entorno de ejecución para la construcción de sistemas distribuidos y concurrentes basados en el modelo de actores. Este toolkit es idóneo para la implementación de sistemas reactivos capaces de gestionar eficientemente la concurrencia y la escalabilidad._
 
-**_Vert.x:_**
+**_`Vert.x:`_**
 
 _Vert.x, un toolkit destinado a la creación de aplicaciones reactivas en la Máquina Virtual de Java (JVM), destaca por su adecuación al desarrollo de aplicaciones que requieren escalabilidad y alto rendimiento._
 
-**_Angular:_**
+**_`Angular:`_**
 
 _Angular, un framework de desarrollo para la construcción de aplicaciones web de página única (SPA), incorpora un enfoque reactivo para gestionar eventos y actualizaciones en la interfaz de usuario._
 
-**_Vue.js:_**
+**_`Vue.js:`_**
 
 _Vue.js, un framework progresivo para la construcción de interfaces de usuario, aunque no exclusivamente reactivo, exhibe características reactivas en su sistema de componentes y en la manipulación del Document Object Model (DOM)._
+
+**Operadores**
+
+_Los operadores son las piezas esenciales que permiten que el código asincrónico sea compuesto fácilmente de forma declarativa._
+
+_**Operadores de creación:**_
+
+**`create()`**
+
+_Convierte una función onSubscription en un Observable._
+
+![image](https://github.com/crisespinosa2402/Consulta2BIM-PFR/assets/115649783/3979f6e7-5c41-4597-9266-427c18cbd368)
+
+![image](https://github.com/crisespinosa2402/Consulta2BIM-PFR/assets/115649783/9487780f-4f11-41cb-8bb7-17c9e801812c)
+
+**`of()`**
+
+_Simplemente convierte una lista de argumentos en una secuencia observable._
+
+![image](https://github.com/crisespinosa2402/Consulta2BIM-PFR/assets/115649783/d8ef76bf-931b-4eae-8ae2-3dd3d86cc430)
+
+**`from()`**
+
+_Crea una secuencia Observable de una matriz o un objeto que se puede iterar._
+
+![image](https://github.com/crisespinosa2402/Consulta2BIM-PFR/assets/115649783/2b85a87b-34e3-48b8-8b94-8ebc4af1c8f5)
+
+**Operadores de transformación:**
+
+**_map()_**
+
+_Transforma cada elemento de la secuencia Observable. Se puede considerar similar a la función de mapa de Array._
+
+![image](https://github.com/crisespinosa2402/Consulta2BIM-PFR/assets/115649783/defc68e4-0fce-4df5-aaba-15c89e689e09)
+
+**Operadores de filtrado:**
+
+**`filter()`**
+
+_Filtra los elementos de la colección y solo nos obtendremos los que cumplan la condición de filtro._
+
+![image](https://github.com/crisespinosa2402/Consulta2BIM-PFR/assets/115649783/48dce601-0d19-488d-9009-1ffaa2c83b7e)
+
+**Operadores de combinación:**
+
+**`merge()`**
+
+_Merge se suscribe a cada entrada dada y simplemente reenvía (sin hacer ninguna transformación) todos los valores de todos los observables de entrada a la salida. La salida observable sólo se completa una vez que se han completado todas las observables de entrada. Cualquier error entregado por un observable será emitido inmediatamente en la salida del observable._
+
+![image](https://github.com/crisespinosa2402/Consulta2BIM-PFR/assets/115649783/b6eafcf0-5053-41bd-afab-3297958ace03)
+
+
+**Operadores de multidifusión:**
+
+**`do()`**
+
+_Intercepta cada emisión en la fuente y ejecuta una función, pero devuelve una salida que es idéntica a la fuente._
+
+![image](https://github.com/crisespinosa2402/Consulta2BIM-PFR/assets/115649783/e4e350db-c438-4079-8d1f-ba7b89b332b5)
+
+
+**Ejemplo:** _Mapear cada click a la posición clientX de ese click, mientras también se registra el evento de clic_
+
+![image](https://github.com/crisespinosa2402/Consulta2BIM-PFR/assets/115649783/e0fe52c6-3e53-4fc0-9775-c1ab18fcb6b6)
+
+**`multicast()`**
+
+_Devuelve un Observable que emite los resultados de la invocación de un selector en los elementos emitidos por un ConnectableObservable(clase que extiende de Observable) que comparte una sola suscripción al stream subyacente._
+
+![image](https://github.com/crisespinosa2402/Consulta2BIM-PFR/assets/115649783/89236dc0-1b6c-43ba-b54e-f967f490c946)
+
+
+**Operadores de manejo de errores:**
+
+**`catch()`**
+
+`Detecta errores en el observable para ser manejado devolviendo un nuevo observable o lanzando un error.`
+
+![image](https://github.com/crisespinosa2402/Consulta2BIM-PFR/assets/115649783/3da29bd7-59f7-4564-ae14-788a35a21fa1)
+
+**Operadores de utilidad:**
+
+**`toPromise()`**
+
+_Convierte una secuencia Observable en una promesa compatible con ES2015._
+
+![image](https://github.com/crisespinosa2402/Consulta2BIM-PFR/assets/115649783/62e83501-0258-439c-846b-9706b71387df)
+
+**`toArray()`**
+
+_Convierte una secuencia Observable en un array._
+
+**Operadores condicionales:**
+
+**`find()`**
+
+_Emite sólo el primer valor emitido por la fuente Observable que cumple con alguna condición._
+
+![image](https://github.com/crisespinosa2402/Consulta2BIM-PFR/assets/115649783/7e82193a-6eed-4e2e-8564-4a1e5266bb21)
+
+**Ejemplo:** _buscar y emitir el primer click que sucede en un elemento ‘DIV’_
+
+![image](https://github.com/crisespinosa2402/Consulta2BIM-PFR/assets/115649783/d69e1c26-5639-4650-a0f8-2a521e16392b)
+
+**Operadores matematicos:**
+
+**`count()`**
+
+_Cuenta el número de emisiones en la fuente y emite ese número cuando se completa la fuente._
+
+![image](https://github.com/crisespinosa2402/Consulta2BIM-PFR/assets/115649783/115a9971-7944-4c6e-a9ba-f7b74ab00eb7)
+
+**Ejemplo:** _contar cuántos números impares hay entre 1 y 100_
+
+![image](https://github.com/crisespinosa2402/Consulta2BIM-PFR/assets/115649783/a021272d-5d11-45fe-9ce8-bd3a9626d065)
+
+
+
+
+
+
 
 
 
