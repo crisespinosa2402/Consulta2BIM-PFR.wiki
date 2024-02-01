@@ -112,7 +112,7 @@ _Crea una secuencia Observable de una matriz o un objeto que se puede iterar._
 
 **Operadores de transformación:**
 
-**_map()_**
+**_`map()`_**
 
 _Transforma cada elemento de la secuencia Observable. Se puede considerar similar a la función de mapa de Array._
 
@@ -199,9 +199,17 @@ _Cuenta el número de emisiones en la fuente y emite ese número cuando se compl
 
 ![image](https://github.com/crisespinosa2402/Consulta2BIM-PFR/assets/115649783/a021272d-5d11-45fe-9ce8-bd3a9626d065)
 
+**Referencias bibliográficas:**
 
+* _Rubio, E. (2017, 14 de noviembre). Programación Reactiva, uso de la librería RxJs. Adictos al Trabajo. https://www.adictosaltrabajo.com/2017/11/14/programacion-reactiva-uso-de-la-libreria-rxjs/#046_
 
+* _Leiva, A. (2020, 6 de agosto). Curso Arquitecturas Gratis: Ingeniería de software, Kotlin, Programación Reactiva. "Programación Reactiva: Qué es, para qué sirve y cómo usarla en Android." https://antonioleiva.com/curso-arquitecturas-gratis/_
 
+* _Radio Michi. (2022, 14 de diciembre). Programación Reactiva: Ventajas y Desventajas. Tech Blog. https://radiomichi.com/programacion-reactiva-ventajas-y-desventa/#:~:text=En%20conclusi%C3%B3n%2C%20la%20programaci%C3%B3n%20reactiva,aprendizaje%20y%20falta%20de%20soporte._
+
+* _Desarrollo Web. (2017, 10 de marzo). ¿Qué es la Programación Reactiva? Una introducción. Profile. https://profile.es/blog/que-es-la-programacion-reactiva-una-introduccion/_
+
+* _Wikipedia. (2024, 25 de enero). Observer pattern. En Wikipedia. https://en.wikipedia.org/wiki/Observer_pattern_
 
 
 
